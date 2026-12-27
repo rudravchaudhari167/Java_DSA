@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0645-set-mismatch) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
 |  |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/rudravchaudhari167/Java_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rudravchaudhari167/Java_DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 <!---LeetCode Topics End-->
